@@ -1,0 +1,39 @@
+name: flutter_multichain_demo
+description: Multichain wallet demo using Dynamic Flutter SDK with signRawMessage.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Dynamic SDK (Flutter)
+  # dynamic_sdk: ^1.2.4
+  # dynamic_sdk_web3dart: ^1.0.0
+  # dynamic_sdk_solana: ^1.0.0
+
+  # Cryptography
+  pointycastle: ^3.9.1         # secp256k1, SHA-256, SHA3, Keccak, RIPEMD-160
+  hashlib: ^1.19.2             # Blake2b with configurable output size
+
+  # Encoding
+  bs58: ^1.0.2                 # Base58 encoding (Tron, Ripple, Mavryk, Solana)
+  bech32: ^0.2.2               # Bech32 encoding (Cosmos, Cardano)
+  convert: ^3.1.1              # Hex encoding/decoding
+
+  # HTTP
+  http: ^1.2.2                 # HTTP client for RPC calls
+
+  # State management
+  provider: ^6.1.2             # ChangeNotifier provider
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
